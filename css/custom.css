@@ -1,0 +1,7 @@
+html { scroll-behavior: smooth; }
+body { background: #141418; }
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.revealed { opacity: 1; transform: translateY(0); }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(196,163,90,.12); }
+.template-item:hover img { transform: scale(1.03); }
+.template-item img { transition: transform .35s ease; }
